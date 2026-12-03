@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Épingle Colonne photo + texte</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#C9A45C}a:hover{color:#EBC876}
+</style>
+</helmet>
+<div style="position: relative; width: 1000px; height: 1500px; overflow: hidden; background: #0A1220">
+<img src="{{PHOTO}}" alt="" style="position: absolute; display: block; object-fit: cover; left: 0; top: 0; width: 440px; height: 1500px">
+<div style="position: absolute; left: 500px; right: 100px; top: 110px; bottom: 110px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 26px; letter-spacing: 0.22em; color: #C9A45C">toolmate.fr</div>
+<div style="display: flex; flex-direction: column; gap: 30px">
+<div style="font-family: Karla, system-ui, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: #C9A45C; ">Grimoire</div>
+<h1 style="margin: 0; font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 64px; line-height: 74px; letter-spacing: 0.04em; color: #EDE6D6; ">Créer ton livre des ombres</h1>
+<div style="width: 60px; height: 1px; background: #C9A45C"></div>
+<p style="margin: 0; font-family: Karla, system-ui, sans-serif; font-size: 30px; line-height: 42px; color: #A9B1C2">Ce qu&#39;on y note, dans quel ordre, et comment le faire vivre au fil des lunes.</p>
+</div>
+<div style="display: inline-flex; align-self: flex-start; align-items: center; height: 76px; padding: 0 40px; border-radius: 999px; background: linear-gradient(180deg, #FBE7B0 0%, #EBC876 45%, #C9A45C 100%); box-shadow: 0 0 22px rgba(235,200,118,0.38); font-family: Karla, system-ui, sans-serif; font-size: 26px; font-weight: 700; color: #0A1220">Lire l&#39;article →</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

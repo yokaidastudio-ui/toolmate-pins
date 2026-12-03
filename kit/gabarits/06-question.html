@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Épingle Question typographique</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#C9A45C}a:hover{color:#EBC876}
+</style>
+</helmet>
+<div style="position: relative; width: 1000px; height: 1500px; overflow: hidden; background: #0A1220">
+<img src="{{PHOTO}}" alt="" style="position: absolute; display: block; object-fit: cover; left: 0; top: 1060px; width: 1000px; height: 440px">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, #0A1220 68%, rgba(10,18,32,0.15) 80%, rgba(10,18,32,0.55) 100%)"></div>
+<div style="position: absolute; left: 0; right: 0; top: -60px; text-align: center; font-family: Marcellus, Georgia, serif; font-size: 900px; line-height: 900px; color: rgba(201,164,92,0.10)">?</div>
+<div style="position: absolute; left: 100px; right: 100px; top: 300px; display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center">
+<div style="font-family: Karla, system-ui, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: #C9A45C; ">Cristaux</div>
+<h1 style="margin: 0; font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 84px; line-height: 90px; letter-spacing: 0.04em; color: #EDE6D6; ">Quelle pierre pour quelle intention ?</h1>
+<div style="display: flex; gap: 22px; font-family: Karla, system-ui, sans-serif; font-size: 30px; font-weight: 700; color: #EDE6D6"><span>Améthyste</span><span style="color: #C9A45C">·</span><span>Quartz rose</span><span style="color: #C9A45C">·</span><span>Cristal de roche</span></div>
+<div style="display: flex; margin-top: 10px"><div style="display: inline-flex; align-self: flex-start; align-items: center; height: 76px; padding: 0 40px; border-radius: 999px; background: linear-gradient(180deg, #FBE7B0 0%, #EBC876 45%, #C9A45C 100%); box-shadow: 0 0 22px rgba(235,200,118,0.38); font-family: Karla, system-ui, sans-serif; font-size: 26px; font-weight: 700; color: #0A1220">Trouver la mienne →</div></div>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 70px; display: flex; justify-content: center"><div style="font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 26px; letter-spacing: 0.22em; color: #EDE6D6">toolmate.fr</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

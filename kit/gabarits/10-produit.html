@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Épingle Produit sur parchemin</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#C9A45C}a:hover{color:#EBC876}
+</style>
+</helmet>
+<div style="position: relative; width: 1000px; height: 1500px; overflow: hidden; background: #0A1220">
+<div style="position: absolute; inset: 0; background: #EADBB8"></div>
+<div style="position: absolute; left: 100px; right: 100px; top: 110px; display: flex; flex-direction: column; gap: 22px">
+<div style="font-family: Karla, system-ui, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0.28em; color: #8E6A2B">GRIMOIRE NUMÉRIQUE</div>
+<h1 style="margin: 0; font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 104px; line-height: 108px; letter-spacing: 0.04em; color: #231A12">Liber Umbrarum</h1>
+<p style="margin: 0; font-family: Karla, system-ui, sans-serif; font-size: 32px; line-height: 44px; color: #4A3D2E">100 sorts, des guides et ton livre des ombres, dans ton téléphone.</p>
+</div>
+<div style="position: absolute; left: 150px; top: 640px; width: 700px; height: 520px; transform: rotate(-4deg); box-shadow: 0 30px 60px rgba(35,26,18,0.35); overflow: hidden; border-radius: 14px">
+<img src="{{PHOTO}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="position: absolute; left: 100px; right: 100px; bottom: 110px; display: flex; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 28px"><div style="display: inline-flex; align-items: center; height: 76px; padding: 0 40px; border-radius: 999px; background: #0A1220; border: 1px solid rgba(201,164,92,0.6); font-family: Karla, system-ui, sans-serif; font-size: 26px; font-weight: 700; color: #EDE6D6">Découvrir →</div><div style="font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 48px; color: #231A12">15 €</div></div><div style="font-family: Marcellus, Georgia, serif; text-transform: uppercase; font-weight: 400; font-size: 26px; letter-spacing: 0.22em; color: #8E6A2B">toolmate.fr</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
